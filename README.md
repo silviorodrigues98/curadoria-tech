@@ -56,3 +56,28 @@ O **Curadoria Tech** é um agente automatizado que varre fontes de vagas globais
 ## 📄 Licença
 
 Este projeto é disponibilizado para fins de portfólio. Todos os direitos reservados.
+
+<!-- START BOT SNAPSHOT -->
+
+_Gerado automaticamente do bot em produção em 03 Dec 2026. O código-fonte, o banco e os tokens não são publicados._
+
+### Comandos
+
+| Comando | O que faz |
+| :--- | :--- |
+| `/start` | Iniciar / Configurar preferências |
+| `/preferencias` | Alterar área, senioridade e escopo |
+| `/status` | Ver status atual e vagas compatíveis |
+| `/ajuda` | Ajuda e instruções |
+
+### Preferências do onboarding
+
+- **Áreas:** 💻 Backend · 🎨 Frontend · ⚡ Full Stack · ☁️ DevOps / Cloud / SRE · 📊 Dados / ML / IA · 📱 Mobile · 🧪 QA / Testes · 🔒 Segurança · 🌐 Outros / Geral
+- **Níveis:** 🌱 Júnior · 🚀 Pleno · ⭐ Sênior · 🏆 Especialista / Staff / Tech Lead · 👔 Gestão (Head / Manager / Diretor) · 🎯 Qualquer nível
+- **Escopo geográfico:** 🇧🇷 Remoto Brasil (PT-BR) · 🌎 Remoto Internacional (Global) · 🌐 Ambos (Brasil + Global)
+
+### Matching
+
+Seleciona a proxima vaga para um perfil, via cascata.
+
+<!-- END BOT SNAPSHOT -->
