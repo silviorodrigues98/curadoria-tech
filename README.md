@@ -12,12 +12,12 @@ O **Curadoria Tech** é um agente automatizado que varre fontes de vagas globais
 
 ## 🛠️ Arquitetura e Stack
 
-- **Linguagem:** Python 3.14
-- **Interface:** Telegram Bot API (`python-telegram-bot` v20+)
-- **Banco de Dados:** SQLite (`usuarios.db`) com espelho JSON para retrocompatibilidade
-- **Verificação:** Playwright (headless Chrome com stealth para contornar Cloudflare)
-- **Infância/Resiliência:** Task Scheduler do Windows com daemon de monitoramento e reinício automático
-- **Logs:** Rastreamento estruturado por usuário (`logs/user_<id>.log`)
+- **Linguagem:** Python 3.11+ / Python 3.14
+- **Interface & Handlers:** Telegram Bot API assíncrona / Telethon / polling dedicado
+- **Banco de Dados:** SQLite (`usuarios.db`) com espelho JSON para retrocompatibilidade e persistência transacional
+- **Verificação via CDP (Chrome DevTools Protocol):** Conexão headless em porta de depuração para testes de links ativos e contorno de barreiras Cloudflare
+- **Resiliência & Watchdog:** Serviço watchdog com reinício automático (Windows VBS / Task Scheduler) e cooldown adaptativo
+- **Logs & Telemetria:** Rastreamento estruturado por usuário e auditoria de pools de vagas (`engagement_history.json`)
 
 ---
 
